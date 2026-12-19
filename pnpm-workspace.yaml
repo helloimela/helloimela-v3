@@ -1,0 +1,3 @@
+# @parcel/watcher is an optional dependency of sass (watch mode only); its build script isn't needed.
+allowBuilds:
+  '@parcel/watcher': false
