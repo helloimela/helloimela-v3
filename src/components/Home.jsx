@@ -42,7 +42,7 @@ export default () => (
           }}
         ></div>
       </Link>
-      <Link to="https://blog.helloimela.com/" target='_blank' className="nav-card left">
+      {/* <Link to="https://blog.helloimela.com/" target='_blank' className="nav-card left">
       <div
           className="img-card"
           style={{
@@ -51,7 +51,7 @@ export default () => (
           }}
         ></div>
         <h4>Blog</h4>
-      </Link>
+      </Link> */}
     </div>
   </>
 );
