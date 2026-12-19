@@ -6,13 +6,23 @@ const Timeline = () => {
     <div className="opening-text">
       <h1>experience</h1>
       <h3>
-        I've been working as a frontend developer for 7+ years with experience
+        I've been working as a frontend developer for 8+ years with experience
         in Javascript, Typescript, React, NextJS, HTML/CSS, SCSS, PostCSS, design
         system, automated testing, and software development lifecycle.
       </h3>
       <ul className="timeline">
-      <li>
-          <div className="year">2023-present</div>
+        <li>
+          <div className="year">2024-present</div>
+          <div className="work">
+            <h2 className="title">GoTo (Gojek)</h2>
+            <p>
+              Senior Frontend Engineer and lead of Asphalt React, the web design system at GoTo. Leading the web design system team building foundational design systems and frontend architectures that help multiple engineering teams move faster.
+            </p>
+            <p className="skills">React, Typescript, Design system, Team leadership</p>
+          </div>
+        </li>
+        <li>
+          <div className="year">2023-2024</div>
           <div className="work">
             <h2 className="title">Regent AB</h2>
             <p>
